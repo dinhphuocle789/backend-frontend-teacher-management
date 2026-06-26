@@ -1,0 +1,13 @@
+# Thư mục cài đặt thư viện (Không đưa lên Github)
+backend/node_modules/
+frontend/node_modules/
+
+# Các file chứa cấu hình bảo mật, mật khẩu database
+backend/.env
+.env
+
+# Các file sinh ra khi build frontend hoặc log lỗi
+frontend/dist/
+frontend/build/
+*.log
+.DS_Store
